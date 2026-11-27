@@ -38862,5 +38862,21 @@
 "elevation_gain": 79.0,
 "source": "strava",
 "streak": 2
+},
+{
+"run_id": 21142954761,
+"name": "Zwift - \u5f00\u59cb\u590d\u5065 \ud83e\udd27",
+"distance": 21088.5,
+"moving_time": "0:34:27",
+"type": "VirtualRide",
+"start_date": "2026-11-27 13:11:27+00:00",
+"start_date_local": "2026-11-27 21:11:27",
+"location_country": "Vanikoro, Temotu, \u6240\u7f57\u95e8\u7fa4\u5c9b",
+"summary_polyline": "d|`fAyfxy^A{A?uH?KEMSQMCwA@]Hs@`@O@OEaFyBa@a@M]CO@wFFOJILGNAjH?NCl@YPEP@LHHN@R@fFETONSJUD}CFUBMNGTARAnEKLQDsB?SBOFKLO`@?PBPP\\LJNFPBlB?NFLLL^@RK`@ILMJQDQ?iF?QAOGKMM_@AODs@AQO_@g@y@G_@?QDOHKh@_@FO@QCOWaACQ@a@Nq@Bc@COGOKIMG[KO?[BWLIHEJEZ@v@AL]l@EXCf@Md@MTWLs@FYHk@^i@d@YJ{@NWRI\\FhIFNHJf@ZHLFLJn@DNJLlAbAHL?NUTEL@\\DZPf@PVTTLD\\DvJ?^ANE`@MbBeAdGqCNEd@EP@NF|AvAl@`@`@PxAb@^TLNPb@Z`BPf@JPv@~@|BxBxCjDp@`@xBv@NHfMxI`_@dWtIhGLJDPANKLQBQCaOcD}LsCyIiBQCQ?MFKLCPA~QGb@O`@YX]Rc@Hc@?w]wAiF]s@O]SYW_@k@Ma@Ga@MmY@u@BODQJMLINCP@`YjGN@PEHMDQ?Q@eUL_@V[NG`@Gb@@PD\\PzYjSjRpMrIhGLJDNAPKLQBQC_NyCmNaDwIiBQ?ODKJGN?PAzQIb@Q^[X_@Pc@Dc@?iI_@kRu@{F]s@M_@Q[W_@k@Sq@Ec@McY@u@BQFOJMLGPCP@rXfGNDPANIFO@Q?aUFa@T]\\Sb@E`@B`@NtJ|Gp_@lWbLbILR?TONWBUEm]{HkIgBW@QJIRAV?lQCTSj@MPQNSJk@Lm@?sJa@uLe@}FYsBMcAQg@Ua@_@We@IUKm@MuY@m@BWJSPMTETBfXdGVDTANODU?qUFUJQNQPKTEVAT@TDRHxm@lb@rIhGFHBJALGHIF[AoMsC",
+"average_heartrate": 142.7,
+"average_speed": 10.202,
+"elevation_gain": 12.0,
+"source": "strava",
+"streak": 1
 }
 ]
