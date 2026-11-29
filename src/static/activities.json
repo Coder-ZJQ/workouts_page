@@ -38878,5 +38878,21 @@
 "elevation_gain": 12.0,
 "source": "strava",
 "streak": 1
+},
+{
+"run_id": 21166843629,
+"name": "Zwift - \u4e24\u4e2a\u5c0f\u65f6\u53f0\u5b50\u80fd\u64e4\u4e00\u5783\u573e\u6876\u9f3b\u6d95 \ud83d\ude02",
+"distance": 66048.4,
+"moving_time": "2:12:24",
+"type": "VirtualRide",
+"start_date": "2026-11-29 11:38:40+00:00",
+"start_date_local": "2026-11-29 19:38:40",
+"location_country": "Vanikoro, Temotu, \u6240\u7f57\u95e8\u7fa4\u5c9b",
+"summary_polyline": "lo`fAcgxy^sFYiAqFx@eI}Bq@{AdHyHrDHtI|DhFRtD|MXhNoFnHnEfLpPn`A~o@|ExA|EuJhNwJjAcIoGkDgIhAcIs@J{E|DSpJqMcF{IvDaMg@kBeDVO~EwF`HR~CrFjEfSsFtArIaBfD|DjEy@~E}DzAcGaB}Q`A]mF`Ee@jJ_MyEiK~DwO~CgCbYi@|ItBxEmC`BkN{AuDdE{BToBmBsDoFg@g@aEfDcO|FqGrIgBjE|CjEyAlO|Bt@`C{CfDb@rEkG`A~ArBhEw@WtChA|@tB]VgD`D}AkAuBeEc@KiCjJvC~LoFlPvH~Lu@tB|EdFm@`DhExJmBpApCbEzAdC_AzAqEmFmFPwF~IoEfCeCvMI`JsGzK_AjJ~BhJg@|DlEbLk@zBsE|D{BdAyGxNkShE{AdDiM]qDdKuBsCoBqCyEyDhBaAw@BaFjAiMeBiLmAoBcHmAEcBfIiA|DqE|FzGfGaAdF}ExCsMw@aBuGkBpAyEa@yFpGiBrIw]xNgEF_NcMyEkBbAmzAAwGeDqEvIyAkH_CSoBpHqCoIsC~HiCwIwAlHaDaBcLG_ErGh@dKsG|DaFkB{ExHpDxHmDbJiD`AaPa@oDmF{ENuEeB_DqLqN}@cJhLiFpTJzEeD|BaFlP}DvAP}JwElBmDvZiB?}@kCn@}UsBmDmCrED~NeBbGsAVkDoEjDoMgAsBwEvEyDxQ}AuCvBoIi@yE`KsJnCoGb@{NlHoFcDkH|FaGa@oFp@iHpGqAq@uEzFsFnAaLiCyEoQwJkTUyVrFv@tIpB`Cg@zAeFkCmN`GWiLyEiFmBcIj@_IdH_DkCeB|Bu@XyCyAc@aErC{DcBFvFaGd@gGfIfAeLyEiAkBlFwByEhAcDg@iH~EBbAqCwBwCuGrBNwG}Bw@}IvEuIq@kBnCiIrC`IpC~CuApCl@q@rAwN~AtF`C|JYjBhAlC`G}EpJ{Gp@oFcIgCb@{BoEcAvBwHOdBnFaDcA}@{DsIB\\hAfDSkExCpDvAE`FjDjBiFxDc@pCmB_BHqEqCq@cClDxBlGiCrFaBqBhA{CoDpAg@eDqDpDsI]qAxCdG~Ua@jJuEhNxClHl@fTcC`BlDbEyItHe@dD~DvJjQ`IrExKwEwAyBlBxGdUuF~KfBjGjBh@tAwBtDk@rA|FMdDmBp@HzCtExC|G_BeDxC|MR|C~FiAhEh@pEdIvNye@`_@uApF@~SoEjAnEjBAdBoIKgAgFx@mIaB}@_CvHiHxC@bJbG~LjLAnNiFjHhEdLpP~fAxr@fBw@fC_IfNuJhAiIyGgDcR~@",
+"average_heartrate": 130.3,
+"average_speed": 8.314,
+"elevation_gain": 789.0,
+"source": "strava",
+"streak": 1
 }
 ]
