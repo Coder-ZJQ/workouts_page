@@ -39006,5 +39006,21 @@
 "elevation_gain": 203.0,
 "source": "strava",
 "streak": 2
+},
+{
+"run_id": 21258121021,
+"name": "Zwift - Tempus Fugit in Watopia (2h LSD)",
+"distance": 82120.3,
+"moving_time": "2:01:07",
+"type": "VirtualRide",
+"start_date": "2026-12-07 07:09:50+00:00",
+"start_date_local": "2026-12-07 15:09:50",
+"location_country": "Puma, Vanikoro, Temotu, \u6240\u7f57\u95e8\u7fa4\u5c9b",
+"summary_polyline": "|w_fAcxbz^cFgCiBwH{@gOpEs@~BwGfKtHMlFlIW`CsCgA_FfDcJqJ_PtIqKkEiLdN_d@eJ_HgAmEpIgTbJGvCcEpGmA^mEaD}E`B{BdCRhHfKpEsGpDxADrEfDlDaErDuAh`@vFvIdGf@vOcBpAnRsCdIjAhKxN~BhEjHlHwMhL~FnChDtFcCwByEiM`DmFuFcHtMuEkHmNyBkAkKpCkIyAoReX~@oF}IvAu_@bEcEgDeDEkEwDaBaEvGyLcLiBzB~CbF]bEuGrAyCbE_JDkIzShAdF~IjGgN`d@hEtLkGdEkA`FvGrHjBbIqDnFlA`EsAjCuKr@lBgH`N{HcBiI{GeIjAyEnGiEoEgLhNod@kJwGaAsEnIuS|IC`DeEnGqA^eE_DgFxB}BzKdLlEwGjDtAJ~E`DfD}DhD}Ab`@bGfJpWkAtAfRsC~InAfKxN~BhEhHlHsMhL|FbCdDbGeCaC{EuMhDqEuFqHtMqEiHuNcCeAiKpCyGyAcTcXbAiFmIrAm`@|DmDgDyDEoEoDwAiEvGqLcLkB~BbDrFa@tD{GtAmC|DyI?{IbTbA`FfJ~GiNzc@~D~EJpEeGvDoA~EvG|HfBnIoD~EnAnEyAbC_L`@~BaH~M_I}JcSlA{EdGaEiEwLfNyc@eJ{GeA{ExI_TnIBvCaE|GyAZcEaDkFxBwB|KdLhEsGtDzA@dEhDrDaE|DsA~_@lFtI|W}@xAxRoC`IjAfKvNbCrEfH~GsMfL|FdCdDpFiA_BoGcNbDuEsFaHtMqEcH{NeCgA{KnCsHqAkRgP`BuFi@yFwIrAa`@zDoFiFiKsBYeEtGaLkLaCjC~C|E[jEmGjA}ChEuICuItS`AhFdJtGiNdd@lEfLkGfEmAzE`KfSoD~EBjIgLr@xBcHbN}HcB}H}GcIrAgF|FsDeEyLbNcd@gJsGcAuEvI_TvIA|CiEhGcAf@iEeDmFtB_C~KbLjEoGnDjAL`FdDfD_ElDyAn`@|FxItWcAvA|RqCpHnAvKnN|BpEhHbHsMbL|F`DlDlFeC}B{EuMbD_FqF{GrM{EiHqNaCgAkKrC_IyAuRyW~@yF}IxAy_@|D{DcDcDMcFqDqAgErGaLeL{BbCdDlF_@vD_HxAsC|DuI?wIdTdA~EbJxGkNzc@nEpLiG~DoAxEdKlSoDbFF~HaLbAjBkHdN{HeBaIaHaInAaFdG_EiEyLlN_d@_JoGiAiFhIoS|IEzCeErGoA^oE_DeFvByBzKfLlEwGpDzAFtEbDnD_EtDwAt_@rF~I~WaAvAzRoCxHlAtKtN`ChEdHrHuMfLdGxB|CpFyAmB{FuMbDyEuFgHtMyEmHsMgBaByIpC{HyAiUgX`A",
+"average_heartrate": 145.9,
+"average_speed": 11.3,
+"elevation_gain": 126.0,
+"source": "strava",
+"streak": 1
 }
 ]
