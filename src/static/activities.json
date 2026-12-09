@@ -39022,5 +39022,21 @@
 "elevation_gain": 126.0,
 "source": "strava",
 "streak": 1
+},
+{
+"run_id": 21271134440,
+"name": "Zwift - The Watopia 150! in Watopia (4h LSD) \u26a1\ufe0f",
+"distance": 154807.0,
+"moving_time": "4:00:01",
+"type": "VirtualRide",
+"start_date": "2026-12-08 05:24:07+00:00",
+"start_date_local": "2026-12-08 13:24:07",
+"location_country": "Vanikoro, Temotu, \u6240\u7f57\u95e8\u7fa4\u5c9b",
+"summary_polyline": "tybfAsgvy^wc@qXkAzXi\\_FtAr`@~i@rC`C_Wfj@rKc{@{l@}BfYu[qFnAz`@`j@pCrB}Vnj@nKm{@wl@gBbYa\\kFzAfa@pi@bCvBwVhj@zK_{@gm@uBhY{[oFxA|`@ri@nCdC}Vfj@nKi{@wl@oB`Yc\\eFzA|`@dj@bCjBwVlj@pKk{@wl@gB~Xe\\eFjAt`@rj@pCtByV|i@zKg{@cm@oBfYa\\cF`Bt`@vi@fC~ByV~i@xK}z@_m@mB`Yk\\cFxAv`@fj@fChBwVnj@rKg{@}l@kB`Yc\\cF|A~`@|i@bCxBwVbj@lKg{@ul@{BfYw[iFpAn`@bj@pC`C{Vxi@~Ki{@cm@aB`Yg\\}ExAt`@vi@jCzByVfj@vK}z@am@uBfYw[qFpAz`@ti@nCtB}Vpj@~Kk{@gm@mBhY_\\aFvAh`@zi@rC`C{Vbj@vKc|@}l@yAdYw[oFpAx`@`j@rC~BaWbj@rKc{@ul@sBdYa\\cFrAh`@~i@rCvB{Vjj@|Ko{@am@aB`Yg\\gFpAp`@pj@rCfBuVnj@pKyz@_m@{BhYe\\aFxAn`@fj@hCpBwVfj@vKq{@_m@_B`Yk\\aF~Az`@bj@fCjB{Vlj@rKc{@{l@sBdYc\\iFzA~`@bj@fCnB{Vfj@~Kc{@gm@mB`Y}[iFrAx`@bj@nCnByVdj@xKuz@cm@cCjY{[iFFj]hl@vFvByVjj@xK_{@em@sBfYa\\_F|Av`@|i@fCvB{Vfj@rKe{@yl@oBbYg\\cFxAp`@|i@nC~B}V`j@vK{z@cm@}BhYw[oFtA`a@bj@hChB{Vtj@pKm{@wl@uBfYu[mFlAv`@lj@jClBuVjj@pKg{@yl@kBdY_\\mFvA~`@ri@pC|BaWjj@rKm{@_m@iBfYc\\gFpAt`@rj@lCpBuV`j@vKi{@_m@qBfYw[sFjAv`@|i@rCbC}Vdj@pKm{@ql@qBbY}[eF~Av`@ti@lCtB{Vlj@xKq{@em@_BbYc\\gFpAt`@fj@rCnB}Vpj@rKe{@{l@sBfY_\\gFxAt`@ri@lCfk@{M",
+"average_heartrate": 146.7,
+"average_speed": 10.75,
+"elevation_gain": 0.0,
+"source": "strava",
+"streak": 2
 }
 ]
