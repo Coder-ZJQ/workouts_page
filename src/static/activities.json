@@ -39134,5 +39134,21 @@
 "elevation_gain": 531.0,
 "source": "strava",
 "streak": 2
+},
+{
+"run_id": 21377352744,
+"name": "Zwift - California Roll in Watopia (2h LSD)",
+"distance": 85605.0,
+"moving_time": "2:07:59",
+"type": "VirtualRide",
+"start_date": "2026-12-17 11:18:16+00:00",
+"start_date_local": "2026-12-17 19:18:16",
+"location_country": "Vanikoro, Temotu, \u6240\u7f57\u95e8\u7fa4\u5c9b",
+"summary_polyline": "dndfAwqwy^kLnD}FeFrH_TpC`ByDjMfFvIsJxMyDPOdF~SOjFpBJfEeClFqLzHiCdIeC`@geA{r@mLwPmHiEmNnFiL@_GuL?cJnH}CnBkHxAd@u@pIrAbGjI?CuBeEwApE}AtAm[te@y^eIkOd@oK_D_GeNWtDqAi@uAiItA}CyCxB{Di@yJmJdCoCgGrFsLwGmVjBuAbFjAuEwKmQcI{DiJb@iDxIuHkDwEbCmAm@iSpGgG~WqErK_MpFf@rLpJzh@eLf@|QmEb]oLl@oEkMcD{AeBjErHxPoOpEpOEeOzChO`AlD`KyCzBPzDeHcEgDvGaEeF_MhIuFuJyEc@gAdCbDlDwCrCqF_GgCdAnElH}@jCiFz@qEeCqBpAxHbVbPY|EmBlCxBmBxCgHnAaA|CtAxDfI[fFiHbHnK_LvUjDhHi@hKjIfPce@r]yA~QzFVg@_IcLt@I~G|G~DxE[@nWjHlE`LnPleA`s@zC_@jCiIvM_JrB_LjEiD?qEqDoDbBoCuAuI_SjFqGaFtFcLr@_G`DxAyDbN`FnI}JzMkD@OpFzSWnFrBFvEaCzEsLxHoClIkCXceAyr@aLkPqHoEmNlFiL@aG}LCuInHaDpBoH`Bv@y@|HrAbGlIAIwBaEyAlEkArAo[`f@o_@eIqN\\kLaDoFaNUvD_Bi@gAeItA_DiDtBaD_@yJuAu@eHlDgCyFrFcMwGgVbBsAfE|B^aAkEkKqQiI}DsJ^uCzI{HmDuE`C}@i@cTvGgGbXsEjKwLnFh@lLjJ`i@eLj@jR{Ef]iLb@uEuMyCsAiBfEtHtPkOlEx@dAtM}@gObDjOx@hDxJ{CfCXnDcH_EoDxGeEeFeMfIcFuJwEe@sAdC`D|DuCdCkFaGqCnArElHs@|BcF~@_FeCoBpAnHdVdP[nFmBdCvB{AzCuHtAaApCdArDxIYbFaH`H~K}KrUdDzGe@tKlIzOie@x]wAlR~FN]gIgLn@UbHbHfErEa@FtWlHlE`LrPbeAzr@xCWrCoIbNmJ`BmKrE_EA_EoD}C~AcDyAaJaSrFmGcFhH}S|CbByDxMbFhIyJxMsDNMhF|SWrFrBJlEqCrFgLnHeC`IeCd@meAsr@oL{PqHiEqNjFeLAsF}L?wIdHqCnBuHbBp@y@bIjAvFvIDIoBcE{AnEsArAi[ze@q_@cImNZaLaDaG_NWtDkAa@uAeItAeDoDxB_D_@}JyAq@wGnDsCgGvF}L{GoU`B{AzDtBj@cA_FsKqRgJkCeId@aDvIoHkDgEbC}Aa@iT~GyFpWaE`KwLdFZrLtJ~i@cL\\pQqEr]uLn@kEkMeDaBaBpEtHbP{O~E",
+"average_heartrate": 144.3,
+"average_speed": 11.148,
+"elevation_gain": 302.0,
+"source": "strava",
+"streak": 3
 }
 ]
