@@ -39166,5 +39166,53 @@
 "elevation_gain": 679.0,
 "source": "strava",
 "streak": 4
+},
+{
+"run_id": 21393940722,
+"name": "Zwift - \u70ed\u4e2a\u8eab\u987a\u4fbf\u5237\u5f20\u56fe \ud83e\udd2a",
+"distance": 10591.4,
+"moving_time": "0:16:32",
+"type": "VirtualRide",
+"start_date": "2026-12-19 01:52:48+00:00",
+"start_date_local": "2026-12-19 09:52:48",
+"location_country": "Vanikoro, Temotu, \u6240\u7f57\u95e8\u7fa4\u5c9b",
+"summary_polyline": "d|`fAwmxy^Aq@@aCGWQQYGqAB[Fo@`@M@MCkCcA_Bu@a@a@M[AQBwFDMJKLGPAvE@pAANC~@]P?LHHN@R@lFITQNUFgAF_B?UDONGTCV@hEIPSF_C@QFOLIPEP?RDRHNJLPHRB`B?RBNJJNFPBPARERINMLSFeGCSEMKKQEQASB{@EQs@sAESASDQLO^UJMBSASYiAAS?STkA?SESKM]Sc@GQ@]LKJK^C`@@`@CN[h@MnAK^IJKHMDo@F]HYNy@r@OF_ANOFKJILEP?b@FdHDPJLj@^HNLr@FPJNtAjABPUXCP?NJp@Vh@VXNFNDlHDjB?PAPEb@QxA}@lGuCf@IT?PFzArAr@f@d@RpA^PHPNVd@`@lBRj@LRn@t@|BxBpCbDNNz@b@fBl@PJ`NlJ~I`GnHhFtLbIbGjEJN@RIPQFS?SEiZaHwK}BSESAQHKLGf@AvQMd@Ub@OJa@Rg@H{@CwWcAoESyD[g@MSG_@Y[_@Ue@EQGi@QoYD}@FQJOPKRCTBfXfGRDTALMFU@_ACeSBSFSJQNMNIf@Kh@BPFPHlNvJb[bTbH`FRR",
+"average_heartrate": 144.9,
+"average_speed": 10.677,
+"elevation_gain": 12.0,
+"source": "strava",
+"streak": 5
+},
+{
+"run_id": 21394166314,
+"name": "Zwift - \u8d85\u7ea7\u5154\u5b50\u51ac\u8bad\u8282 W3 \u8d5b\u6bb5 Mountain Route",
+"distance": 31062.9,
+"moving_time": "0:50:17",
+"type": "VirtualRide",
+"start_date": "2026-12-19 02:12:13+00:00",
+"start_date_local": "2026-12-19 10:12:13",
+"location_country": "Puma, Vanikoro, Temotu, \u6240\u7f57\u95e8\u7fa4\u5c9b",
+"summary_polyline": "fz_fA{i~y^mBgAyAiBoAsDS}BRuAd@u@bIkGBo@Wg@sCgCNc@lBk@gAoKC_Cn@kDzBuCtGaC|LyAnE_AxAwAzBqF|AmAnBk@tBAlBl@fAz@`EpF|Bz@~Hq@~KsCXa@oBoHfBqAnWeHl`@gJ|EoBzBwBb@JzB`CjA@Xm@@_AuB}B@aCiAeBFmAl@e@nCBxBiAfF_BlIeAjFSlGf@pFtArJbGrFlI~BlATfCKfEp@hBh@NrAS`C_Br@cB[mCHaAp@gAjAGt@p@Z~Jl@~B|@jAvBXv@e@hAsDgA{FTmGiAuOh@wB`A_@lBCpI@zBRn@r@P|EpAz@vBVzBmAlD}@t@cGpBiEjGiCbAKtC|AhFvEfEzB\\hD`Dp@h@`@nCdEMvE`DhEb@dBWtDwBhDU`Av@~I}AzAuDrBy@G_CmBy@Lw@r@s@~C{AhASr@`@rAhCtCCrCuA|D_DlByATgEm@}IBu@m@y@gCq@q@sFLkBe@wA{@qAmDKuDcAoAsA[mDHyDs@gBf@}FlH_DjJDf@h@l@aAdHj@|FjAnDlEdFqAxG_A|@qHvDwCDoCc@{@JuBzAI`CtBfAv@EtA_A~B{DfCYjIaFxAkGGo@gEuEaAiCu@cGbAoHOe@g@C_CdKLjEiD~BmBtIgChFmBjAg@GWc@AoA~@wE[_AgBIcCdCu@bEQbG{@rEGtDmA^aA]s@eDHqCS_EfAgJWiAmAuAiAR{AvDH`GEjG_@bCcArBcAb@i@aAgCmC\\oE~AoCl@{BIuAoA]qBz@kBzDe@jBSnEi@`Dc@tA]DiAeAU_ANgBfBmF@mA]WmA@kBjBc@DgR{DoEwAk@o@OcAp@yFg@aBc@E]V_A|AYdAOxC[Ve@ISa@IsEaAm@w]_GcNR_AcA}CoKqAuAcAOiBnAQbCvHpP{At@_KxAm@d@Kx@X^z@HnJoAjALqAn@gLbAMd@P`@h@HlGW~BNfAb@d@zDrBjCNn@SdA{Bj@MVf@~BQl@cAEsC}C}@a@w@d@qAlE[d@W?sCoEe@SiMjIkFyJ_Be@gCJy@b@?lAn@bBnBfAEl@sAnAsA`@cAcA_A[OgA_AqAq@Km@Ni@r@K`A~AlA@`BtBdA}@|@JbAQL}A^kAGqA_BoByFcA_BcBaAsHaC}EoD}A}Ci@sCDeB^aAnHuFb@{@UaAsCiCLe@pBm@kA}L^oEbCwDvF{B",
+"average_heartrate": 180.5,
+"average_speed": 10.296,
+"elevation_gain": 682.0,
+"source": "strava",
+"streak": 5
+},
+{
+"run_id": 21398828933,
+"name": "Zwift - 6 x 4 Min Lightning Laps in Watopia (2h LSD)",
+"distance": 89784.9,
+"moving_time": "2:10:04",
+"type": "VirtualRide",
+"start_date": "2026-12-19 11:34:07+00:00",
+"start_date_local": "2026-12-19 19:34:07",
+"location_country": "Vanikoro, Temotu, \u6240\u7f57\u95e8\u7fa4\u5c9b",
+"summary_polyline": "`{dfAk|vy^c@kB}CcC`B_Du@{AJ{Co@gBqAC{PtF_GgFJgCnF{GBeEzA{@pAf@XhAyBjEeAzFdEhFZ|BmJfMsDHStFf@f@zBYdDd@zIcAhFrBDdEiChFoLvHyCpIqBPwCwAuy@el@sBq@eB`BUfVgYeGkAZ@l\\rAjCnNrAvZx@pAsBZeSth@bLt@U_UeQsb@}YsAWeB`BQfVsYmGgA`@?f\\rArCxJhAv^`AlAsBC}Q`@i@bj@|KBi@sAiAgx@qi@mBvAGdVaZeGgAf@@~[vAzCdKdAr]fA|A{B\\aSth@fLx@QMy@eKqHel@ca@uAS}ArAErVyYeGiAX?d\\jApCdKjAx]fAzAmB@iRh@g@|i@zKMy@eR}Mae@w[qASaBdBSdVyYkGw@Z?n\\rAlC|MrAf[x@pAuB@{Qd@e@hh@~Kr@OOu@sJaHwl@qa@qAOuApAMpVgZiGw@XAj\\nAlClHfA~`@jApAyBX_Szh@fLp@YUw@oKyH_i@s^eDqAaB~AG`VyYaGgAZ?d\\lAlCvG~@na@pArAqBDmR^Wnh@dLv@QOy@iJ{Gek@g`@eC_AcB~AI`ViZkGcAh@Dp\\l@~AfBdAnh@dBhAwB?sQ`@i@nh@bLr@KIu@aKqHil@aa@oAU}AxAIfVwYcGiAVEr\\tAnCzH~@d`@jAzAyB?iR\\Wjh@`Lx@OSy@wHsFsp@kc@iBtAQjVkYiGkATAv\\lAhCjF|@xb@vA|A_CV}R~h@hLr@k@yx@sk@aBUuArAMnVsYgGkAZAl\\r@rBlB`Axg@jBvAoBEaR^o@nh@dL`A[gOiLuh@k^mAW_BzAMbVwY_GiA\\@h\\rAjCbIdAx_@lAzAqBCmRj@a@zf@vKbBEcKwIqj@w_@sCeA}A~AQdVuYiGgA\\Ar\\t@jBfB|@`h@hBpAuBCuQ\\o@fj@vKMy@qLsIqj@y_@sAUyApAKnVgZgGaAh@D`\\pAjCjLjAl\\bAzAqB@_Rb@k@nh@dLx@k@wy@wk@sA@}@nAYjVkYkG{@H]v@Nx[fAvBlBn@hg@|AfAeBBgRh@g@bf@rKbBTZ]{x@al@eBOmA|AUfVsYoGeAd@Bl\\nAhCnIfA|_@bArAsBXaSth@fLx@QMy@yJiH{n@ya@eBzAMfV{YeGgA^?h\\rAlC~NrAxYz@`B_CB}Qb@_@ti@|KEaAyK}H",
+"average_heartrate": 142.9,
+"average_speed": 11.505,
+"elevation_gain": 18.0,
+"source": "strava",
+"streak": 5
 }
 ]
