@@ -39614,5 +39614,21 @@
 "elevation_gain": 239.0,
 "source": "strava",
 "streak": 2
+},
+{
+"run_id": 21543936811,
+"name": "Zwift - Glen Etive in Video",
+"distance": 6470.0,
+"moving_time": "0:09:03",
+"type": "VirtualRide",
+"start_date": "2027-01-01 12:01:47+00:00",
+"start_date_local": "2027-01-01 20:01:47",
+"location_country": "Glen Etive Road, \u9ad8\u5730, \u82cf\u683c\u5170;\u8607\u683c\u862d, \u82f1\u56fd;\u82f1\u570b",
+"summary_polyline": "oqsxIz|z\\h@hDXpAz@lCr@fBd@~@\\f@l@b@bAf@VRb@h@lEtIz@xBnAbCPj@Lp@l@nEZhDVbEH`C?h@KzBAl@PtAXjANlAt@vKHf@v@bD|@nFr@zDd@fBj@zAlB~D~AbCb@|@bAtCt@|Bh@nAdArBPj@Nn@V`D^~CfAtH^pDV|AXfAd@pAbAdC`BpDV~@Dd@HbC@zACl@MzAq@vDIr@Gt@K|EE~EKbDDdD?lBUzEGnD@rBPdDRhBLn@Pl@Tj@Vb@v@r@T`@z@xB~@tBNj@bAdF~AdHj@vBRb@TZbAdAj@f@RXP^Hd@Dh@?j@Eh@WjAM^QZoBfCQZM^Kb@Ch@Df@RfAvBpI\\lBLjAFnARlF@rBIrB_AfN]xDm@vEEb@EjA@hADb@t@bF^tDFhADjA@pBArBEhAIhAS`AW~@wAhEi@pBQx@G`AD`AD^\\tA`@bAl@n@^h@Th@Rv@VbB^`EB~@YrD{@dHaAfKUdDu@fNEh@Kb@Qj@}@dB[r@cAtCwAdCoAhB",
+"average_heartrate": 109.4,
+"average_speed": 11.915,
+"elevation_gain": 40.0,
+"source": "strava",
+"streak": 3
 }
 ]
